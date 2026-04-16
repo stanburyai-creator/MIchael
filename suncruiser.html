@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suncruiser™ – Follow the Sun</title>
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+:root {
+    --primary: #cfa64a;
+    --dark: #1a1a1a;
+    --light: #ffffff;
+    --grey: #f5f5f5;
+}
+
+body { color: var(--dark); line-height: 1.6; }
+
+section { padding: 60px 10%; }
+
+h1, h2, h3 { margin-bottom: 20px; }
+p { margin-bottom: 15px; }
+
+.hero {
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+                url('https://images.unsplash.com/photo-1505691938895-1758d7feb511') center/cover;
+    color: white;
+    display: flex;
+    align-items: center;
+}
+
+.hero-content { max-width: 600px; }
+
+.hero h1 { font-size: 3rem; }
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-top: 20px;
+    text-decoration: none;
+    background: var(--primary);
+    color: white;
+    border-radius: 4px;
+}
+
+.btn.secondary {
+    background: transparent;
+    border: 2px solid white;
+}
+
+.value { background: var(--grey); text-align: center; }
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+.feature-box {
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+}
+
+.problem { text-align: center; }
+
+.process { background: var(--grey); }
+
+.process-steps {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.cta {
+    background: var(--dark);
+    color: white;
+    text-align: center;
+}
+
+@media (max-width: 768px) {
+    .hero h1 { font-size: 2rem; }
+}
+</style>
+</head>
+
+<body>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>Suncruiser™</h1>
+        <h2>Follow the Sun. Own Your Space.</h2>
+        <p>A handcrafted, fully customisable outdoor system that transforms your garden into a dynamic comfort zone.</p>
+        <a href="#" class="btn">Request Your Custom Suncruiser</a>
+        <a href="#" class="btn secondary">Explore Models</a>
+    </div>
+</section>
+
+<section class="value">
+    <h2>Designed for European Living</h2>
+    <p>The Suncruiser is a precision-built rotating lounge system that follows the sun throughout the day.</p>
+    <p><strong>✔ Rotates with the sun</strong> | <strong>✔ Fully customisable</strong> | <strong>✔ Family-safe</strong> | <strong>✔ Built to last</strong></p>
+</section>
+
+<section class="problem">
+    <h2>Tired of chasing the sun?</h2>
+    <p>Most outdoor setups are static. The sun moves. Your comfort disappears.</p>
+    <p><strong>Suncruiser solves this.</strong></p>
+    <p>Your seating adapts to the sun—so you don’t have to.</p>
+</section>
+
+<section>
+    <h2>Core Features</h2>
+    <div class="features">
+        <div class="feature-box">
+            <h3>Rotation System</h3>
+            <p>Smooth, controlled movement to follow the sun.</p>
+        </div>
+        <div class="feature-box">
+            <h3>Handmade</h3>
+            <p>Built by hand with precision and care.</p>
+        </div>
+        <div class="feature-box">
+            <h3>Customisable</h3>
+            <p>Tailored to your space and lifestyle.</p>
+        </div>
+        <div class="feature-box">
+            <h3>Family-Safe</h3>
+            <p>Stable and secure for everyday use.</p>
+        </div>
+    </div>
+</section>
+
+<section class="value">
+    <h2>A Centrepiece for Outdoor Living</h2>
+    <p>Morning coffee. Afternoon shade. Evening relaxation.</p>
+    <p>The Suncruiser adapts to your day.</p>
+</section>
+
+<section class="process">
+    <h2>Built for You</h2>
+    <div class="process-steps">
+        <div><h3>1. Consultation</h3><p>We understand your needs.</p></div>
+        <div><h3>2. Design</h3><p>Configured to your specifications.</p></div>
+        <div><h3>3. Crafting</h3><p>Hand-built with care.</p></div>
+        <div><h3>4. Installation</h3><p>Delivered and ready to use.</p></div>
+    </div>
+</section>
+
+<section>
+    <h2>See It In Action</h2>
+    <div class="gallery">
+        <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511">
+        <img src="https://images.unsplash.com/photo-1494526585095-c41746248156">
+        <img src="https://images.unsplash.com/photo-1472224371017-08207f84aaae">
+    </div>
+</section>
+
+<section class="cta">
+    <h2>Transform Your Garden</h2>
+    <p>Experience outdoor living without compromise.</p>
+    <a href="#" class="btn">Request Your Custom Suncruiser</a>
+</section>
+
+</body>
+</html>
